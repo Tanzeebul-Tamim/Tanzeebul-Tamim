@@ -140,35 +140,35 @@
 <details open> 
   <summary align="center"><h3>📘 Portfolio Highlights 📂</h3></summary>
   <br/>
-  <p align="center">
+<p align="center">
     <a href="https://github.com/Tanzeebul-Tamim/MTB-Coaching-Client">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=MTB-Coaching-Client&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="readme-typing-svg">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=MTB-Coaching-Client&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="MTB-Coaching-Client">
     </a>
     <a href="https://github.com/Tanzeebul-Tamim/MTB-Coaching-Server">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=MTB-Coaching-Server&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="github-readme-streak-stats">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=MTB-Coaching-Server&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="MTB-Coaching-Server">
     </a>
-       <a href="https://github.com/Tanzeebul-Tamim/UniMate-UMS">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Unimate-UMS&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true&show_description=true" alt="latex-gboard-dictionary">
+    <a href="https://github.com/Tanzeebul-Tamim/UniMate-UMS">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Unimate-UMS&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true&show_description=true" alt="UniMate-UMS">
     </a>
     <a href="https://github.com/Tanzeebul-Tamim/Fluffy-Friends-Client">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Fluffy-Friends-Client&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="github-readme-youtube-cards">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Fluffy-Friends-Client&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="Fluffy-Friends-Client">
     </a>
     <a href="https://github.com/Tanzeebul-Tamim/Fluffy-Friends-Server">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Fluffy-Friends-Server&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="unedit-for-reddit">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Fluffy-Friends-Server&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="Fluffy-Friends-Server">
     </a>
-        <a href="https://github.com/Tanzeebul-Tamim/Simple-Tally-Counter">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Simple-Tally-Counter&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true&show_description=true" alt="minimalistic-wallpaper-collection">
+    <a href="https://github.com/Tanzeebul-Tamim/Simple-Tally-Counter">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Simple-Tally-Counter&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true&show_description=true" alt="Simple-Tally-Counter">
     </a>
-        <a href="https://github.com/Tanzeebul-Tamim/Age-of-The-Evil-Emperor">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin?username=Tanzeebul-Tamim&repo=Age-of-The-Evil-Emperor&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="custom-icon-badges">
+    <a href="https://github.com/Tanzeebul-Tamim/Age-of-The-Evil-Emperor">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Age-of-The-Evil-Emperor&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="Age-of-The-Evil-Emperor">
     </a>
     <a href="https://github.com/Tanzeebul-Tamim/Assignment-Compiler">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Assignment-Compiler&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="unicode-formatter">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=Assignment-Compiler&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true" alt="Assignment-Compiler">
     </a>
     <a href="https://github.com/Tanzeebul-Tamim/CSE111-Summer-Fall-2024">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=CSE111-Summer-Fall-2024&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true&show_description=true" alt="table2ascii">
+    <img width="278" src="https://github-readme-stats-amber-two-20.vercel.app/api/pin/?username=Tanzeebul-Tamim&repo=CSE111-Summer-Fall-2024&theme=react&bg_color=1F222E&title_color=61dafb&hide_border=true&icon_color=F8D866&show_icons=true&show_description=true" alt="CSE111-Summer-Fall-2024">
     </a>
-  </p>
+</p>
 
   <a href="https://github.com/Tanzeebul-Tamim?tab=repositories"><img align alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
 </details>
